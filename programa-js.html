@@ -1,0 +1,132 @@
+<!DOCTYPE HTML>
+<html lang="pt">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calculadora de custo de viagem em grupo - shelzio Barber Studio">
+  <title>Programa JS | shelzio Barber Studio</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/programa.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="Logótipo shelzio Barber Studio"><span>shelzio
+        <small>BARBER STUDIO</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰ <span class="sr-only">Abrir
+        menu</span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre</a><a
+        href="contacto.html">Contacto</a>
+      <a class="active" href="programa-js.html" target="_blank" rel="noopener">Programa JS</a><a
+        href="https://html5up.net/forty" target="_blank" rel="noopener">Link template</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">PROGRAMA JAVASCRIPT</p>
+      <h1>Calculadora de viagem em grupo</h1>
+      <p>Programa académico em JavaScript para calcular o custo de uma viagem de acordo com o pacote escolhido e o
+        número de viajantes.</p>
+    </section>
+
+    <section class="program-section">
+
+      <!-- Boas-vindas e relógio (preenchidos por programa.js) -->
+      <div id="boasvindas" class="welcome-clock" aria-live="polite">A preparar a mensagem de boas-vindas...</div>
+
+      <div class="calculator-card">
+        <div class="calculator-heading">
+          <p class="eyebrow">PASSO A PASSO</p>
+          <h2>Calcula a tua viagem</h2>
+          <p>Escolhe o pacote e indica o número de viajantes. Todo o viajante embarca com seguro de viagem (0,45% do
+            valor cobrado a cada um). Grupos com mais de 50 viajantes recebem 5% de desconto sobre o subtotal.</p>
+        </div>
+
+        <form id="travel-form" class="travel-form">
+
+          <div class="form-row">
+            <label for="pacote">Pacote de viagem</label>
+            <select id="pacote" name="pacote" required>
+              <option value="500">Prata — 500 MT por viajante</option>
+              <option value="1000">Ouro — 1.000 MT por viajante</option>
+              <option value="1500">Diamante — 1.500 MT por viajante</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="viajantes">Número de viajantes</label>
+            <input type="number" id="viajantes" name="viajantes" min="1" step="1" placeholder="Ex.: 25" required>
+          </div>
+
+          <div class="button-row">
+            <button type="submit" class="button button-gold">Calcular custo</button>
+            <button type="reset" class="button button-outline">Limpar</button>
+          </div>
+
+        </form>
+
+        <p id="erro-calculo" class="error-message" role="alert"></p>
+
+        <!-- Factura (preenchida por programa.js) -->
+        <section id="factura" class="invoice" hidden>
+          <div class="invoice-top">
+            <div>
+              <p class="eyebrow">RESUMO DA VIAGEM</p>
+              <h2>Factura</h2>
+            </div>
+            <div class="invoice-mark" aria-hidden="true">CB</div>
+          </div>
+
+          <p id="invoice-package" class="invoice-package"></p>
+
+          <div class="invoice-line">
+            <span>Número de viajantes</span>
+            <strong id="invoice-travellers"></strong>
+          </div>
+          <div class="invoice-line">
+            <span>Subtotal</span>
+            <strong id="invoice-subtotal"></strong>
+          </div>
+          <div class="invoice-line discount-line">
+            <span>Desconto de grupo (+50 viajantes)</span>
+            <strong id="invoice-discount"></strong>
+          </div>
+          <div class="invoice-line">
+            <span>Seguro de viagem (0,45%)</span>
+            <strong id="invoice-insurance"></strong>
+          </div>
+          <div class="invoice-line invoice-total">
+            <span>Total a pagar</span>
+            <strong id="invoice-total"></strong>
+          </div>
+
+          <p class="invoice-note">Cálculo académico: o desconto de 5% é aplicado sobre o subtotal antes de adicionar o
+            seguro de viagem obrigatório.</p>
+
+          <button type="button" class="button button-dark" onclick="window.print()">Imprimir factura</button>
+        </section>
+      </div>
+
+      <p class="program-back"><a href="index.html" class="text-link">← Voltar ao início</a></p>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>shelzio Basilio © Copyright 2025</p>
+    <p>shelzio Barber Studio · Design baseado em <a href="https://html5up.net/forty" target="_blank"
+        rel="noopener">Forty by HTML5 UP</a></p>
+  </footer>
+</body>
+
+</html>

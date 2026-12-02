@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+<title id="title">Claiton Barber Studio</title>
+<rect x="2" y="2" width="96" height="96" rx="48" fill="#10100f" stroke="#c7a35a" stroke-width="3"/>
+<g fill="none" stroke="#e2c783" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="34" cy="34" r="10"/><circle cx="34" cy="66" r="10"/>
+<path d="M41 40 L72 70 M41 60 L72 30 M45 50 L75 50"/>
+</g>
+<path d="M49 20 L49 80" stroke="#c7a35a" stroke-width="1.5" opacity=".7"/>
+</svg>

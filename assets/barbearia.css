@@ -1,0 +1,529 @@
+/* =====================================================
+   CLAITON BARBER STUDIO
+   Personalização do template Forty - HTML5 UP
+   Ficheiro: assets/barbearia.css
+   ===================================================== */
+
+
+/* =====================================================
+   1. CORES E CONFIGURAÇÕES GERAIS
+   ===================================================== */
+
+:root {
+    --barber-gold: #c9a45c;
+    --barber-gold-light: #d4af65;
+    --barber-dark: #20243e;
+    --barber-darker: #171a2d;
+    --barber-light: #f5f1e8;
+    --barber-white: #ffffff;
+    --barber-text: #eeeeee;
+}
+
+/* Mantém o fundo original escuro do Forty */
+body {
+    background-color: var(--barber-dark);
+}
+
+/* Cor dos títulos */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--barber-white);
+}
+
+/* Cor dos links */
+a {
+    transition: color 0.25s ease;
+}
+
+a:hover {
+    color: var(--barber-gold) !important;
+}
+
+
+/* =====================================================
+   2. CABEÇALHO E LOGÓTIPO
+   ===================================================== */
+
+#header .logo strong {
+    background-color: var(--barber-white);
+    color: var(--barber-gold);
+}
+
+#header .logo span {
+    color: var(--barber-white);
+    letter-spacing: 0.2em;
+}
+
+/* Menu superior */
+#header nav a {
+    color: var(--barber-white);
+}
+
+
+/* =====================================================
+   3. MENU LATERAL
+   ===================================================== */
+
+#menu {
+    background-color: var(--barber-darker);
+}
+
+#menu .links li a {
+    color: var(--barber-white);
+}
+
+#menu .links li a:hover {
+    color: var(--barber-gold) !important;
+}
+
+#menu .button.primary {
+    background-color: var(--barber-gold);
+    color: var(--barber-darker) !important;
+}
+
+
+/* =====================================================
+   4. BANNER PRINCIPAL (imagem de fundo: images/banner.jpg)
+   ===================================================== */
+
+#banner.major {
+    background-color: var(--barber-dark);
+    background-image:
+        linear-gradient(rgba(20, 22, 38, 0.60), rgba(20, 22, 38, 0.80)),
+        url("../images/banner.png") !important;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+/* Remove a camada de cor original do Forty (para a imagem ficar visível) */
+#banner.major:before,
+#banner.major:after {
+    background-color: transparent !important;
+    background-image: none !important;
+    opacity: 0 !important;
+}
+
+/* Garante que o texto fica por cima da imagem */
+#banner.major > .inner {
+    position: relative;
+    z-index: 2;
+}
+
+/* Título do banner */
+#banner h1 {
+    color: var(--barber-white);
+    letter-spacing: 0.01em;
+}
+
+/* Linha de destaque */
+#banner .major h1:after {
+    background-color: var(--barber-gold);
+}
+
+/* Texto do banner */
+#banner .content p {
+    color: var(--barber-white);
+}
+
+/* Efeito parallax só em ecrãs grandes */
+@media screen and (min-width: 981px) {
+    #banner.major {
+        background-attachment: fixed;
+    }
+}
+
+/* Botões */
+.button.primary,
+input[type="submit"].primary {
+    background-color: var(--barber-gold);
+    color: var(--barber-darker) !important;
+    border-color: var(--barber-gold);
+}
+
+.button.primary:hover,
+input[type="submit"].primary:hover {
+    background-color: var(--barber-gold-light);
+}
+
+
+/* =====================================================
+   5. QUATRO IMAGENS DOS BLOCOS DO INDEX
+   ===================================================== */
+
+#one.tiles article:nth-child(1) .image img {
+    content: url("../images/imagem1.jpg");
+}
+
+#one.tiles article:nth-child(2) .image img {
+    content: url("../images/imagem2.jpg");
+}
+
+#one.tiles article:nth-child(3) .image img {
+    content: url("../images/imagem3.jpg");
+}
+
+#one.tiles article:nth-child(4) .image img {
+    content: url("../images/imagem4.jpg");
+}
+
+/* Mantém a apresentação das imagens do Forty */
+#one.tiles article .image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+/* Efeito de aproximação ao passar o rato */
+#one.tiles article:hover .image img {
+    transform: scale(1.05);
+}
+
+/* Camada de cor dos blocos: mais suave, para a foto aparecer */
+#one.tiles article:before {
+    opacity: 0.45 !important;
+    transition: opacity 0.35s ease;
+}
+
+/* Ao passar o rato, a foto fica ainda mais visível */
+#one.tiles article:hover:before {
+    opacity: 0.25 !important;
+}
+
+/* Mantém o texto legível sobre a foto */
+#one.tiles article .major h3,
+#one.tiles article .major p {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+/* Texto sobre os blocos */
+#one.tiles article .major h3,
+#one.tiles article .major p {
+    color: var(--barber-white);
+}
+
+
+/* =====================================================
+   6. SECÇÕES DE CONTEÚDO
+   ===================================================== */
+
+#main {
+    background-color: var(--barber-dark);
+}
+
+#main > section {
+    border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Linha dourada nos títulos das secções */
+#main .major h2:after,
+#main .major h1:after {
+    background-color: var(--barber-gold);
+}
+
+/* Texto */
+#main p {
+    color: var(--barber-text);
+}
+
+
+/* =====================================================
+   7. PÁGINAS INTERIORES
+   ===================================================== */
+
+/* Banner personalizado para Serviços, Sobre e Programa JS */
+.barber-hero {
+    background-color: var(--barber-dark);
+    color: var(--barber-white);
+    padding: 60px 30px;
+}
+
+.barber-hero h1,
+.barber-hero h2 {
+    color: var(--barber-white);
+}
+
+.barber-hero p {
+    color: var(--barber-text);
+}
+
+
+/* =====================================================
+   8. TABELA DE SERVIÇOS
+   ===================================================== */
+
+.barber-services {
+    padding-top: 3em;
+    padding-bottom: 3em;
+}
+
+.barber-services table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.barber-services th {
+    background-color: var(--barber-darker);
+    color: var(--barber-gold);
+}
+
+.barber-services td,
+.barber-services th {
+    padding: 1em;
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.barber-services tbody tr:hover {
+    background-color: rgba(201, 164, 92, 0.08);
+}
+
+
+/* =====================================================
+   9. PROGRAMA JAVASCRIPT
+   ===================================================== */
+
+.program-section {
+    padding-top: 3em;
+    padding-bottom: 3em;
+}
+
+/* Mensagem de boas-vindas e relógio */
+.welcome-clock {
+    background-color: var(--barber-darker);
+    border-left: 4px solid var(--barber-gold);
+    padding: 1.5em;
+    margin-bottom: 2em;
+    color: var(--barber-white);
+    line-height: 1.8;
+}
+
+/* Formulário da calculadora */
+#travel-form label {
+    color: var(--barber-white);
+}
+
+#travel-form input,
+#travel-form select,
+#travel-form textarea {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: var(--barber-white);
+}
+
+/* Opções do select */
+#travel-form select option {
+    background-color: var(--barber-dark);
+    color: var(--barber-white);
+}
+
+/* Foco dos campos */
+#travel-form input:focus,
+#travel-form select:focus,
+#travel-form textarea:focus {
+    border-color: var(--barber-gold);
+    box-shadow: 0 0 0 1px var(--barber-gold);
+}
+
+/* Erros */
+.error-message {
+    color: #ff9999;
+    margin-top: 1em;
+}
+
+/* Resumo / factura */
+.invoice {
+    margin-top: 2em;
+    padding: 2em;
+    background-color: var(--barber-darker);
+    border: 1px solid rgba(201, 164, 92, 0.5);
+}
+
+.invoice[hidden] {
+    display: none !important;
+}
+
+.invoice h2 {
+    color: var(--barber-gold);
+}
+
+.invoice-package {
+    font-weight: bold;
+    margin-bottom: 1.5em;
+}
+
+.invoice-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 1em;
+    padding: 0.8em 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.invoice-line strong {
+    color: var(--barber-white);
+    text-align: right;
+}
+
+.discount-line strong {
+    color: var(--barber-gold);
+}
+
+.invoice-total {
+    margin-top: 0.5em;
+    border-top: 2px solid var(--barber-gold);
+    border-bottom: none;
+    font-size: 1.15em;
+}
+
+.invoice-total strong {
+    color: var(--barber-gold);
+}
+
+.invoice-note {
+    font-size: 0.85em;
+    margin-top: 1.5em;
+}
+
+
+/* =====================================================
+   10. CONTACTOS (formulário e secção do index)
+   ===================================================== */
+
+#contact input,
+#contact select,
+#contact textarea {
+    background-color: rgba(255, 255, 255, 0.04);
+    color: var(--barber-white);
+}
+
+#contact input:focus,
+#contact select:focus,
+#contact textarea:focus {
+    border-color: var(--barber-gold);
+}
+
+#contact label {
+    color: var(--barber-white);
+}
+
+#contact .contact-method .icon {
+    color: var(--barber-gold);
+}
+
+
+/* =====================================================
+   11. RODAPÉ
+   ===================================================== */
+
+#footer {
+    background-color: var(--barber-darker);
+}
+
+#footer .copyright {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+#footer .copyright a {
+    color: var(--barber-gold);
+}
+
+#footer .copyright a:hover {
+    color: var(--barber-white) !important;
+}
+
+
+/* =====================================================
+   12. RESPONSIVIDADE
+   ===================================================== */
+
+@media screen and (max-width: 736px) {
+
+    #banner.major {
+        background-position: center;
+    }
+
+    #banner h1 {
+        font-size: 2em;
+    }
+
+    .barber-hero {
+        padding: 40px 20px;
+    }
+
+    .barber-services {
+        padding-top: 2em;
+        padding-bottom: 2em;
+    }
+
+    .barber-services td,
+    .barber-services th {
+        padding: 0.65em;
+        font-size: 0.85em;
+    }
+
+    .invoice {
+        padding: 1.2em;
+    }
+
+    .invoice-line {
+        font-size: 0.9em;
+    }
+
+    .program-section {
+        padding-top: 2em;
+        padding-bottom: 2em;
+    }
+}
+
+
+/* =====================================================
+   13. IMPRESSÃO DA FACTURA
+   ===================================================== */
+
+@media print {
+
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    #factura,
+    #factura * {
+        visibility: visible;
+    }
+
+    #factura {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 1em;
+        background: #ffffff !important;
+        color: #000000 !important;
+        border: 1px solid #cccccc;
+    }
+
+    #factura h2,
+    #factura p,
+    #factura span,
+    #factura strong {
+        color: #000000 !important;
+    }
+
+    #factura button {
+        display: none !important;
+    }
+}
